@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 740" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111B36"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="100" x2="480" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9A24D" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="740" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="185" fill="url(#accent)" fill-opacity="0.22"/>
+  <rect x="28" y="28" width="544" height="684" rx="18" stroke="#C9A24D" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Editorial silhouette -->
+  <circle cx="300" cy="255" r="78" fill="#1A2647" stroke="#C9A24D" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M155 565C155 462.827 219.919 390 300 390C380.081 390 445 462.827 445 565V630H155V565Z" fill="#1A2647" stroke="#C9A24D" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="300" y="655" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#E2C178" letter-spacing="2">FRANKLINE MUYEKU</text>
+  <text x="300" y="685" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8" letter-spacing="1.5">PORTRAIT PLACEHOLDER · DROP REAL PHOTO HERE</text>
+</svg>
